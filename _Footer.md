@@ -1,1 +1,1 @@
-[Linkedin](https://www.linkedin.com/in/danielport/) [Email](danieljamesport@gmail.com)
+[Linkedin](https://www.linkedin.com/in/danielport/) 
